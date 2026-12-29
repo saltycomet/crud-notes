@@ -9,8 +9,8 @@ Rust, Anchor, LiteSVM
 | --- | --- | --- |
 | create_note | anynone | create new note |
 | update_note | author | edit text |
-| read_note | author | returns its id and text |
-| remove | anyone | removes by id and returns rent |
+| read_note | anyone | returns its id and text |
+| remove | author | removes by id and returns rent |
 
 ## Accounts
 | Account | Seed | fields |
