@@ -1,5 +1,5 @@
 # CRUD Notes
-Notes on Solana: create, update, read, remove. Editing note can only its author The test is running locally via LiteSVM.
+Notes on Solana: create, update, read, remove. Editing note can only its author. The test is running locally via LiteSVM.
 
 ## Stack
 Rust, Anchor, LiteSVM
